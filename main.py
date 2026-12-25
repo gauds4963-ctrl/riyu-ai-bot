@@ -22,7 +22,8 @@ if not GEMINI_API_KEY:
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 
-async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -&gt; None:
+async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None: if update.message: await update.message.reply_text("Hello! Send me a message and I will reply using Gemini.")
+
     if update.message:
         await update.message.reply_text("Hello! Send me a message and I will reply using Gemini.")
 
